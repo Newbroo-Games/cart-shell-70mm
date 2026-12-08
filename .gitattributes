@@ -1,0 +1,5 @@
+# byte for byte: the meshes, the projects and the pictures
+*.stl binary
+*.3mf binary
+*.png binary
+*.dxf text eol=lf
