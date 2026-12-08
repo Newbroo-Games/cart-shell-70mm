@@ -76,8 +76,8 @@ the standard end label (2.75 x 0.5625 in).
 
 ## Status
 
-This exact shell has not been printed yet. Print one cart and try it with your board in a
-console before you print a batch.
+Printed and tested: the first cart, in PETG on a Bambu Lab P2S, fits its board. Print one
+cart and try it with your own board in a console before you print a batch.
 
 ## Credit
 
