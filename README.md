@@ -13,8 +13,8 @@ a border on the front that frames a standard label, and prints with no supports.
 | `stl/label_half.stl` | the label half (the front), with the label border |
 | `stl/back_half.stl` | the back half: two hooks at the opening end, two screw holes at the top end |
 | `stl/crossbar.stl` | the crossbar, which stands across the opening end with the board's fingers through its slot |
-| `bambu/70mm-shell-1-cart.3mf` | Bambu Studio project: one label half and one back half (1 h 49 min, 49 g of PETG) |
-| `bambu/70mm-shell-3-carts.3mf` | three of each (5 h 10 min, 148 g) |
+| `bambu/70mm-shell-1-cart.3mf` | Bambu Studio project: one label half and one back half (1 h 47 min, 49 g of PETG) |
+| `bambu/70mm-shell-3-carts.3mf` | three of each (5 h 5 min, 148 g) |
 | `bambu/crossbars-3.3mf` | three crossbars (38 min, 9 g) |
 | `bambu/crossbars-42.3mf` | 42 crossbars (5 h 39 min, 124 g) |
 | `board/board-outline-70mm.dxf` | the board's outline in mm, for your PCB tool |
@@ -48,6 +48,9 @@ Room for parts, with the shell closed:
 
 - Print each part as it lies in its file: the halves outside face down, the crossbar flat
   with its arms up. No supports.
+- The long edges of each half's face are rounded. Where the round meets the plate, a 45
+  degree slope fills under it (1.76 mm in from the side at the plate, up to 0.88 mm high),
+  so the edge's first layers step out evenly, with nothing printed over air.
 - We print PETG on a Bambu Lab P2S with a 0.4 mm nozzle and a SuperTack plate. The
   projects in `bambu/` carry those settings: open them in Bambu Studio (File > Open
   Project). On another printer, slice the STLs with these:
@@ -79,6 +82,10 @@ the standard end label (2.75 x 0.5625 in).
 Printed and tested: the first cart, in PETG on a Bambu Lab P2S, fits its board. Print one
 cart and try it with your own board in a console before you print a batch.
 
+The 45 degree slope under the face's long edges came after that first cart (December
+2026), once a test print showed it smooths those edges; the photos below show the cart
+before it.
+
 <p>
 <img src="images/printed-front.jpg" alt="The printed shell's front, with the border that frames the label" width="49%">
 <img src="images/printed-open.jpg" alt="The printed shell open, with a board on the 70 mm outline in it" width="49%">
@@ -92,8 +99,9 @@ Left: the front, with the border that frames the label. Right: open, with a boar
 Based on "Atari 2600 Cartridge Shell - Easy Print" by norm8332,
 https://www.thingiverse.com/thing:1790785, licensed under Creative Commons Attribution
 (CC BY). Changed: the inside made 70 mm wide for these boards; a border on the label
-half's face that frames the front label; fillets where the crossbar's arms meet its
-plate; two hooks and two screws in place of the four screws.
+half's face that frames the front label; a 45 degree slope under the rounded long edges
+of each half's face; fillets where the crossbar's arms meet its plate; two hooks and two
+screws in place of the four screws.
 
 ## License
 
